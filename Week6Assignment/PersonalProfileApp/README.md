@@ -87,14 +87,17 @@ dotnet ef database update
 Қосымша тест дәлелдері:
 
 - [10-valid-jpeg.png](docs/screenshots/10-valid-jpeg.png) — JPEG таңдау формасы.
-- [10-valid-jpeg-result.png](docs/screenshots/10-valid-jpeg-result.png) — JPEG сақталғаннан кейінгі профиль.
+- [10-valid-jpeg-result.png](docs/screenshots/10-valid-jpeg-result.png) — нақты жүктелген JPEG көрсетілген профиль.
 - [11-valid-png.png](docs/screenshots/11-valid-png.png) — PNG таңдау формасы.
-- [11-valid-png-result.png](docs/screenshots/11-valid-png-result.png) — PNG сақталғаннан кейінгі профиль.
+- [11-valid-png-result.png](docs/screenshots/11-valid-png-result.png) — нақты жүктелген PNG көрсетілген профиль.
 - [12-size-limit-selected.png](docs/screenshots/12-size-limit-selected.png) — 2 MB-тан үлкен файл таңдауы.
-- [13-gif-extension.png](docs/screenshots/13-gif-extension.png) — GIF whitelist арқылы қабылданбайды.
+- [12-size-limit-rejected.png](docs/screenshots/12-size-limit-rejected.png) — өлшем шегінен асқан файлдың серверде қабылданбауы.
+- [13-gif-extension.png](docs/screenshots/13-gif-extension.png) — жіберер алдында таңдалған GIF файлы.
+- [13-txt-rejected.png](docs/screenshots/13-txt-rejected.png) — TXT файл whitelist арқылы қабылданбайды.
 - [14-magic-bytes.png](docs/screenshots/14-magic-bytes.png) — жалған PNG атауы бар жарамсыз мазмұн қабылданбайды.
 - [15-edit-before-save.png](docs/screenshots/15-edit-before-save.png) — Edit формасындағы бастапқы аватар және таңдалған жаңа файл.
-- [15-edit-result.png](docs/screenshots/15-edit-result.png) — ауыстырудан кейінгі профиль суреті.
+- [15-edit-result.png](docs/screenshots/15-edit-result.png) — ауыстырудан кейін нақты жүктелген жаңа PNG көрсетілген профиль.
+- [search-last-name.png](docs/screenshots/search-last-name.png), [search-specialty.png](docs/screenshots/search-specialty.png), [search-trim.png](docs/screenshots/search-trim.png) — тегі, мамандығы және артық бос орынмен іздеу нәтижелері.
 
 Нақты тест жүргізу қадамдары мен нәтижелер [docs/VERIFICATION.md](docs/VERIFICATION.md) құжатында берілген.
 
