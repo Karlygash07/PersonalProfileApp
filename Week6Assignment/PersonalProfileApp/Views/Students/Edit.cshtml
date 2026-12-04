@@ -1,0 +1,48 @@
+@model PersonalProfileApp.Models.Student
+
+@{
+    ViewData["Title"] = "Студентті өңдеу";
+}
+
+<h1 class="h2 mb-4">Студентті өңдеу</h1>
+
+<form asp-action="Edit" asp-route-id="@Model.Id" method="post" enctype="multipart/form-data" class="form-panel">
+    <input type="hidden" asp-for="Id" />
+    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+    <div class="mb-3">
+        <label asp-for="FirstName" class="form-label">Аты</label>
+        <input asp-for="FirstName" class="form-control" />
+        <span asp-validation-for="FirstName" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="LastName" class="form-label">Тегі</label>
+        <input asp-for="LastName" class="form-control" />
+        <span asp-validation-for="LastName" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="Specialty" class="form-label">Мамандығы</label>
+        <input asp-for="Specialty" class="form-control" />
+        <span asp-validation-for="Specialty" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Қазіргі аватар</label>
+        <div>
+            @{
+                ViewData["AvatarSize"] = "large";
+            }
+            @await Html.PartialAsync("_StudentAvatar", Model)
+        </div>
+    </div>
+    <div class="mb-3">
+        <label for="ProfileImage" class="form-label">Жаңа сурет (міндетті емес)</label>
+        <input id="ProfileImage" type="file" name="ProfileImage" accept="image/jpeg,image/png" class="form-control" />
+        <span class="text-danger">@Html.ValidationMessage("ProfileImage")</span>
+        <div class="form-text">Жаңа сурет жүктемесеңіз, қазіргі аватар сақталады.</div>
+    </div>
+    <button type="submit" class="btn btn-primary">Өзгерістерді сақтау</button>
+    <a asp-action="Details" asp-route-id="@Model.Id" class="btn btn-link">Болдырмау</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

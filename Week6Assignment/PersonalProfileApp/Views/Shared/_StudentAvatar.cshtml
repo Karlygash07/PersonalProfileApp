@@ -1,0 +1,19 @@
+@model PersonalProfileApp.Models.Student
+
+@{
+    var size = ViewData["AvatarSize"]?.ToString() == "large" ? "student-avatar--large" : "student-avatar--small";
+    var firstInitial = string.IsNullOrWhiteSpace(Model.FirstName) ? "?" : Model.FirstName.Trim()[0].ToString().ToUpperInvariant();
+    var lastInitial = string.IsNullOrWhiteSpace(Model.LastName) ? "?" : Model.LastName.Trim()[0].ToString().ToUpperInvariant();
+}
+
+@if (!string.IsNullOrWhiteSpace(Model.ProfileImagePath))
+{
+    <img src="@Model.ProfileImagePath" alt="@Model.FirstName @Model.LastName аватары"
+         class="student-avatar @size" />
+}
+else
+{
+    <span class="student-avatar student-avatar--placeholder @size" aria-label="@Model.FirstName @Model.LastName">
+        @firstInitial@lastInitial
+    </span>
+}

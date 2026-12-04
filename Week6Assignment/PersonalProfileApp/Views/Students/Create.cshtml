@@ -1,0 +1,38 @@
+@model PersonalProfileApp.Models.Student
+
+@{
+    ViewData["Title"] = "Студент қосу";
+}
+
+<h1 class="h2 mb-4">Студент қосу</h1>
+
+<form asp-action="Create" method="post" enctype="multipart/form-data" class="form-panel">
+    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+    <div class="mb-3">
+        <label asp-for="FirstName" class="form-label">Аты</label>
+        <input asp-for="FirstName" class="form-control" />
+        <span asp-validation-for="FirstName" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="LastName" class="form-label">Тегі</label>
+        <input asp-for="LastName" class="form-control" />
+        <span asp-validation-for="LastName" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="Specialty" class="form-label">Мамандығы</label>
+        <input asp-for="Specialty" class="form-control" />
+        <span asp-validation-for="Specialty" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label for="ProfileImage" class="form-label">Профиль суреті (міндетті емес)</label>
+        <input id="ProfileImage" type="file" name="ProfileImage" accept="image/jpeg,image/png" class="form-control" />
+        <span class="text-danger">@Html.ValidationMessage("ProfileImage")</span>
+        <div class="form-text">JPEG немесе PNG, ең көбі 2 MB.</div>
+    </div>
+    <button type="submit" class="btn btn-primary">Сақтау</button>
+    <a asp-action="Index" class="btn btn-link">Артқа</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

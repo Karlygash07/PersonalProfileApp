@@ -1,0 +1,27 @@
+@model PersonalProfileApp.Models.Student
+
+@{
+    ViewData["Title"] = "Студент туралы";
+}
+
+<h1 class="h2 mb-4">Студент туралы</h1>
+<section class="card student-details">
+    <div class="card-body d-flex flex-column flex-sm-row align-items-center align-items-sm-start gap-4">
+        @{
+            ViewData["AvatarSize"] = "large";
+        }
+        @await Html.PartialAsync("_StudentAvatar", Model)
+        <dl class="row mb-0 flex-grow-1">
+            <dt class="col-sm-4">Аты</dt>
+            <dd class="col-sm-8">@Model.FirstName</dd>
+            <dt class="col-sm-4">Тегі</dt>
+            <dd class="col-sm-8">@Model.LastName</dd>
+            <dt class="col-sm-4">Мамандығы</dt>
+            <dd class="col-sm-8">@Model.Specialty</dd>
+        </dl>
+    </div>
+</section>
+<div class="mt-3">
+    <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Өңдеу</a>
+    <a asp-action="Index" class="btn btn-link">Тізімге қайту</a>
+</div>

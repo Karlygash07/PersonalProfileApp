@@ -7,7 +7,7 @@
 - Email: karlygash_abdiyeva@mail.ru.
 - GitHub профилі: [Karlygash07](https://github.com/Karlygash07).
 
-Жас, туған жер, жұмыс тәжірибесі және жетістіктер қосылмаған. Дағдылар оқу барысында үйреніп жүрген технологиялар ретінде көрсетілген. Портфолиода осы визитка жобасы ғана бар; репозиторий сілтемесі толтырылған.
+Жас, туған жер, жұмыс тәжірибесі және жетістіктер қосылмаған. Дағдылар оқу барысында үйреніп жүрген технологиялар ретінде көрсетілген. Портфолио бетінде визитка жобасы көрсетілген; репозиторий сілтемесі толтырылған.
 
 ## Іске қосу
 
@@ -65,3 +65,11 @@ dotnet run --project PersonalProfileApp --launch-profile http
 Қарлығаштың жеке Git репозиторийі бұрынғы портфолионың commit тарихын қамтымайды. Жергілікті бөлек көшірме `artifacts/KarlygashProfileApp` бумасында дайындалған. `.gitignore` build нәтижелері мен IDE баптауларын елемейді.
 
 Тексеру нәтижелері: [docs/VERIFICATION.md](docs/VERIFICATION.md).
+
+## 6-апта: іздеу, пагинация және қауіпсіз сурет жүктеу
+
+Осы репозиторийге 6-аптаның бөлек, іске қосылатын MVC тапсырмасы қосылды. Ол бастапқы .NET 8 портфолио файлдарын алмастырмай, `Week6Assignment/PersonalProfileApp` ішінде SQLite және EF Core қолданады.
+
+- Код, іске қосу командалары және скриншот тізімі: [Week6Assignment/PersonalProfileApp/README.md](Week6Assignment/PersonalProfileApp/README.md).
+- 15 функционалдық тексеріс пен нәтижелері: [Week6Assignment/PersonalProfileApp/docs/VERIFICATION.md](Week6Assignment/PersonalProfileApp/docs/VERIFICATION.md).
+- Іске қосу: `dotnet run --project Week6Assignment/PersonalProfileApp/PersonalProfileApp.csproj`.
